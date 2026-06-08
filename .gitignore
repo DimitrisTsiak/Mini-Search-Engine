@@ -1,0 +1,11 @@
+*.tar
+
+*.pdf
+
+*.db
+
+*.html
+
+saved_html/
+
+__pyacache__/
